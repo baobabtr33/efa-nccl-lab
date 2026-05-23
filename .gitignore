@@ -1,0 +1,59 @@
+# Credentials & keys — never commit
+*.pem
+*.key
+*.pub
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+*credentials*.json
+aws-exports.js
+
+# Terraform state contains secrets and resource IDs
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+!example.tfvars
+
+# CloudFormation / ParallelCluster / eksctl local config
+.pcluster/
+kubeconfig
+kubeconfig.*
+
+# Profiler outputs (large binary files)
+*.nsys-rep
+*.qdrep
+*.ncu-rep
+*.sqlite
+
+# Build artifacts
+build/
+dist/
+*.o
+*.obj
+*.so
+*.dylib
+*.exe
+a.out
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Logs & local notes
+*.log
+NOTES.local.md
+scratch/
